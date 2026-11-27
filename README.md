@@ -1,0 +1,28 @@
+# molnar-repo — Personal Arch Linux Repository
+
+Arch Linux `pacman` repository hosting packages for **Conky NextGen** and its companion tools.
+
+## Setup (`/etc/pacman.conf`)
+
+Add the following section to `/etc/pacman.conf`:
+
+```ini
+[molnar-repo]
+SigLevel = Optional TrustAll
+Server = https://molnari811023.github.io/arch-repo/$arch
+```
+
+Then refresh and install:
+
+```bash
+sudo pacman -Sy
+sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git
+```
+
+## Included Packages
+
+- `conky-mng-1.26.0.r4.g8ddbf3b-1-x86_64.pkg.tar.zst`
+- `conky-nextgen-git-1.1.0.r178.g50646fe-1-any.pkg.tar.zst`
+- `googlefindmytools-git-r164.660be53-1-any.pkg.tar.zst`
+- `python-pyicloud-2026.11.2-1-any.pkg.tar.zst`
+
