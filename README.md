@@ -21,7 +21,7 @@ sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git
 
 ## Included Packages
 
-- `conky-mng-1.26.3.r3.gb8475d1-1-x86_64.pkg.tar.zst`
+- `conky-mng-1.26.3.r4.g1d108ea-1-x86_64.pkg.tar.zst`
 - `conky-nextgen-git-1.1.0.r188.gda04eb9-1-any.pkg.tar.zst`
 - `gnome-shell-extension-conky-layer-git-1.0.0.r6.g4c4fa7f-1-any.pkg.tar.zst`
 - `googlefindmytools-git-r164.660be53-1-any.pkg.tar.zst`
