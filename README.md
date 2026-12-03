@@ -16,7 +16,7 @@ Then refresh and install:
 
 ```bash
 sudo pacman -Sy
-sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git
+sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git rustunes_patched
 ```
 
 ## Included Packages
@@ -29,3 +29,6 @@ sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git
 - `rustunes-bin-0.3.0-1-x86_64.pkg.tar.zst`
 - `rustunes_patched-0.3.0-1-x86_64.pkg.tar.zst`
 
+
+### Notes
+- **`rustunes_patched`**: `rustunes` patched with Apple Books (EPUB, PDF) and Audiobooks (`.m4b` / `.m4a` / `.mp3`) USB/Wi-Fi sync (`rustunes books list|add|remove|clear|list-audiobooks|add-audiobook|remove-audiobook`), until upstream [fbiba/rustunes#6](https://github.com/fbiba/rustunes/pull/6) is merged.
