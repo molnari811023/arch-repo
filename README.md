@@ -27,7 +27,7 @@ sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git
 - `googlefindmytools-git-r164.660be53-1-any.pkg.tar.zst`
 - `python-pyicloud-2026.11.2-1-any.pkg.tar.zst`
 - `rustunes-bin-0.3.0-1-x86_64.pkg.tar.zst`
-- `rustunes_patched-0.3.0-1-x86_64.pkg.tar.zst`
+- `rustunes_patched-0.3.0-2-x86_64.pkg.tar.zst`
 
 
 ### Notes
