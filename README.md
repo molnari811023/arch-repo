@@ -16,16 +16,17 @@ Then refresh and install:
 
 ```bash
 sudo pacman -Sy
-sudo pacman -S conky-nextgen-git conky-mng python-pyicloud googlefindmytools-git rustunes_patched
+sudo pacman -S conky-nextgen-git conky-mng python-pyicloud litunes googlefindmytools-git
 ```
 
 ## Included Packages
 
-- `conky-mng-1.26.3.r4.g1d108ea-1-x86_64.pkg.tar.zst`
-- `conky-nextgen-git-1.1.0.r202.g61e460a-1-any.pkg.tar.zst`
+- `conky-mng-1.27.2.r1.gb0da527-1-x86_64.pkg.tar.zst`
+- `conky-nextgen-git-1.1.0.r212.g59e4af6-1-any.pkg.tar.zst`
 - `gnome-shell-extension-conky-layer-git-1.0.0.r6.g4c4fa7f-1-any.pkg.tar.zst`
 - `googlefindmytools-git-r164.660be53-1-any.pkg.tar.zst`
-- `python-pyicloud-2026.11.2-1-any.pkg.tar.zst`
+- `litunes-0.1.0-6-x86_64.pkg.tar.zst`
+- `python-pyicloud-2026.12.0-2-any.pkg.tar.zst`
 - `rustunes-bin-0.3.0-1-x86_64.pkg.tar.zst`
 - `rustunes_patched-0.3.0-2-x86_64.pkg.tar.zst`
 
