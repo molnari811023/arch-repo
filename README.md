@@ -26,7 +26,7 @@ sudo pacman -S conky-nextgen-git conky-mng icloud-rs python-pyicloud litunes goo
 - `gnome-shell-extension-conky-layer-git-1.0.0.r6.g4c4fa7f-1-any.pkg.tar.zst`
 - `googlefindmytools-git-r164.660be53-1-any.pkg.tar.zst`
 - `icloud-rs-0.1.2-1-x86_64.pkg.tar.zst`
-- `litunes-0.2.0-1-x86_64.pkg.tar.zst`
+- `litunes-0.2.1-1-x86_64.pkg.tar.zst`
 - `python-pyicloud-2026.12.3-1-any.pkg.tar.zst`
 - `rustunes-bin-0.3.0-1-x86_64.pkg.tar.zst`
 - `rustunes_patched-0.3.0-2-x86_64.pkg.tar.zst`
